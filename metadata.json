@@ -1,0 +1,6 @@
+{
+  "name": "Linceo.club",
+  "description": "Official hub and subdomain directory for Linceo.club — linking to MineMansion, TNT, MineCmd, and 99 Nights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
