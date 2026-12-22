@@ -48,4 +48,12 @@ export const SUBDOMAIN_SITES: SubdomainSite[] = [
     url: 'https://today.linceo.club',
     description: 'Daily log, notes, and current highlights.',
   },
+  {
+    id: 'redstone',
+    index: '06',
+    name: 'Redstone',
+    host: 'redstone.linceo.club',
+    url: 'https://redstone.linceo.club/',
+    description: 'Redstone circuits, logic contraptions, and builds.',
+  },
 ];
