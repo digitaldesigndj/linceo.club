@@ -56,4 +56,12 @@ export const SUBDOMAIN_SITES: SubdomainSite[] = [
     url: 'https://redstone.linceo.club/',
     description: 'Redstone circuits, logic contraptions, and builds.',
   },
+  {
+    id: 'destructo',
+    index: '07',
+    name: 'Destructo',
+    host: 'destructo.linceo.club',
+    url: 'https://destructo.linceo.club/',
+    description: 'Destruction experiments and demolition sandboxes.',
+  },
 ];
