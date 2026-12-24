@@ -64,4 +64,12 @@ export const SUBDOMAIN_SITES: SubdomainSite[] = [
     url: 'https://destructo.linceo.club/',
     description: 'Destruction experiments and demolition sandboxes.',
   },
+  {
+    id: 'cannoncraft',
+    index: '08',
+    name: 'CannonCraft',
+    host: 'cannoncraft.linceo.club',
+    url: 'https://cannoncraft.linceo.club/',
+    description: 'TNT cannons, launcher designs, and ballistic tests.',
+  },
 ];
